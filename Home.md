@@ -2,7 +2,7 @@
 
 This app looks at ``/var/log/seclab.out``,  and renders an SVG.
 
-The SVG is served from https://thewhitehat.club/timecard.svg. It takes optional query parameters ``start`` and ``stop``. These are dates, in the format ``YYYY-MM-DD``. For example,  https://thewhitehat.club/timecard.svg?start=2017-04-06&end=2017-06-16 only includes statistics from Spring 2017.
+The SVG is served from https://thewhitehat.club/timecard.svg. It takes optional query parameters ``start`` and ``end``. These are dates, in the format ``YYYY-MM-DD``. For example,  https://thewhitehat.club/timecard.svg?start=2017-04-06&end=2017-06-16 only includes statistics from Spring 2017.
 
 ## Details
 
